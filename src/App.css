@@ -1,0 +1,166 @@
+
+/* ENCABEZADO INSTITUCIONAL */
+
+.topbar {
+  background: #092752;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 7px 5%;
+}
+
+.topbar-contenido {
+  max-width: 1250px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  box-shadow: 0 3px 15px rgba(9, 39, 82, 0.10);
+}
+
+.header-contenido {
+  max-width: 1250px;
+  min-height: 90px;
+  margin: auto;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo-instituto {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.logo-icono {
+  width: 65px;
+  height: 65px;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.logo-icono img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.logo-texto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.4;
+}
+
+.logo-texto strong {
+  color: #12366b;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.logo-texto small {
+  color: #667085;
+  font-size: 11px;
+}
+
+.navegacion {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.nav-enlace {
+  color: #344054;
+  font-size: 12px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav-enlace:hover,
+.nav-enlace.activo {
+  color: #d69a22;
+}
+
+.boton-header {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 11px 15px;
+  background: #12366b;
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.boton-header:hover {
+  background: #092752;
+}
+
+.menu-movil {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: #12366b;
+}
+
+@media (max-width: 950px) {
+  .header-contenido {
+    flex-wrap: wrap;
+  }
+
+  .menu-movil {
+    display: block;
+  }
+
+  .navegacion {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 15px 0;
+  }
+
+  .navegacion.navegacion-abierta {
+    display: flex;
+  }
+
+  .nav-enlace {
+    padding: 10px;
+  }
+
+  .boton-header {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .topbar-contenido {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .header-contenido {
+    padding: 10px 15px;
+  }
+
+  .logo-icono {
+    width: 52px;
+    height: 52px;
+  }
+
+  .logo-texto strong {
+    font-size: 11px;
+  }
+}
